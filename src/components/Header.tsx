@@ -75,7 +75,7 @@ const Header: React.FC = () => {
             
             <div className="flex items-center space-x-3 pl-4 border-l border-gray-200">
               <a 
-                href="https://learn.codingskills.co.in" 
+                href="https://app.codingskills.co.in" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="px-6 py-2 rounded-full font-fredoka font-bold text-sm text-secondary border-2 border-secondary hover:bg-secondary hover:text-white transition-all duration-300 shadow-sm"
@@ -121,7 +121,7 @@ const Header: React.FC = () => {
           ))}
           <div className="w-full max-w-xs flex flex-col gap-3 mt-4 pt-4 border-t border-gray-100">
             <a 
-              href="https://learn.codingskills.co.in" 
+              href="https://app.codingskills.co.in" 
               target="_blank" 
               rel="noopener noreferrer"
               onClick={closeMobileMenu}

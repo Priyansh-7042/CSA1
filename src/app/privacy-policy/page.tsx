@@ -20,7 +20,7 @@ export default function PrivacyPolicyPage() {
 
         <div className="prose prose-lg text-gray-600 font-poppins max-w-none prose-h2:font-fredoka prose-h2:text-2xl prose-h2:text-dark-base prose-h2:mt-8 prose-h2:mb-4 prose-p:mb-4">
           <p>
-            Coding Skills Academy ("we", "us", or "our") operates the website <a href="https://codingskills.co.in" className="text-secondary hover:underline">codingskills.co.in</a> and the learning platform at <a href="https://learn.codingskills.co.in" className="text-secondary hover:underline">learn.codingskills.co.in</a>. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or enrol in our courses.
+            Coding Skills Academy ("we", "us", or "our") operates the website <a href="https://codingskills.co.in" className="text-secondary hover:underline">codingskills.co.in</a> and the learning platform at <a href="https://app.codingskills.co.in" className="text-secondary hover:underline">app.codingskills.co.in</a>. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or enrol in our courses.
           </p>
           <p>
             Please read this policy carefully. If you disagree with its terms, please discontinue use of the site.
